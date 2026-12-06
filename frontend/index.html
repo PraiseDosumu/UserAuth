@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="/static/script.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+
+    </header>
+
+    <main>
+        <section id="pg_one" class="pg_one">
+            <button id="login">Login</button>
+            <button id="signup">Signup</button>
+        </section>
+
+        <section id="login_pg" class="login_pg" hidden>
+            <h2>Welcome Back</h2>
+            <form id="loginform">
+
+                <label for="email">Email</label>
+                <input type="email" id="loginemail" name="loginemail">
+
+                <label for="password">Password</label>
+                <input type="password" id="loginpwd" name="loginpwd">
+
+                <button type="submit" id="login_submit">Login</button>
+                <button type="button" id="forgotpassword">Forgot Password</button>
+                <button type="button" id="login_home">Home</button>
+
+                <p id="feedback_login"></p>
+            </form>
+        </section>
+
+        <section id="signup_pg" class="signup_pg" hidden>
+            <h2>Register</h2>
+            <form id="signupform">
+                <label for="firstname">First Name</label>
+                <input type="text" id="firstname" name="firstname">
+
+                <label for="lastname">Last Name</label>
+                <input type="text" id="lastname" name="lastname">
+
+                <label for="email">Email Address</label>
+                <input type="email" id="signupemail" name="signupemail">
+
+                <label for="signuppassword">Password</label>
+                <input type="password" id="signuppwd" name="signuppwd">
+
+                <label for="pwdconfirm">Confirm Password</label>
+                <input type="password" id="pwdconfirm" name="pwdconfirm">
+
+                <button type="submit" id="signup_submit">Register</button>
+                <button type="button" id="signup_home">Home</button>
+
+                <p id="feedback_signup"></p>
+            </form>
+        </section>
+
+        <section id="forgetpwd" hidden>
+            <h2>Password change</h2>
+            <form id="pwdchange">
+                <label for="emailchange">Email</label>
+                <input type="text" id="emailchange" name="emailchange">
+
+                <label for="pwdchange">New Password</label>
+                <input type="password" id="newpwd" name="pwdchange">
+
+                <label for="changeconfirm">Confirm new Password</label>
+                <input type="password" id="newpwdcon" name="changeconfirm">
+
+                <button type="submit" id="pwdchangesubmit">Change Password</button>
+                
+                <p id="change_login"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+
+    </footer>
+</body>
+</html>
