@@ -99,8 +99,8 @@ document.getElementById("pwdchange").addEventListener('submit', async (e)=>{
     const newpwd =  document.getElementById('newpwd').value;
     const newpwdconfirm = document.getElementById('newpwdcon').value;
 
-    if (new !== newpwdconfirm){
-        document.getElementById('change_login').textContent = ("Password does not macth");
+    if (newpwd !== newpwdconfirm){
+        document.getElementById('change_login').textContent = ("Password does not match");
     }
 
     payload = {
