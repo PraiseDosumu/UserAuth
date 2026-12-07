@@ -1,0 +1,79 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 30px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f1f5f9;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+main {
+    width: 100%;
+    max-width: 400px;
+}
+
+#pg_one,
+#login_pg,
+#signup_pg,
+#forgetpwd {
+    padding: 28px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+#pg_one {
+    text-align: center;
+}
+
+h2 {
+    margin-top: 0;
+    color: #285d8f;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 12px 0 5px;
+}
+
+input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font: inherit;
+}
+
+button {
+    margin-top: 12px;
+    padding: 10px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #397fbd;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2e6798;
+}
+
+#feedback_login,
+#feedback_signup,
+#change_login {
+    color: #285d8f;
+}
