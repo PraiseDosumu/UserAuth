@@ -65,7 +65,7 @@ document.getElementById('loginform').addEventListener('submit', async (e)=>{
 
     if (!emaillogin || !passwordlogin) {document.getElementById('feedback_login').textContent = "Please fill in all fields"; }
 
-    payload = {
+    const payload = {
         emaillogin, 
         passwordlogin
     }
@@ -76,7 +76,7 @@ document.getElementById('loginform').addEventListener('submit', async (e)=>{
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify(payload)
         });
-        const data = response.json()
+        const data = await response.json()
 
         if (!response.ok) {
             throw new Error(data.detail || "Registration failed");
@@ -101,25 +101,27 @@ document.getElementById("pwdchange").addEventListener('submit', async (e)=>{
 
     if (newpwd !== newpwdconfirm){
         document.getElementById('change_login').textContent = ("Password does not match");
+        return;
     }
 
-    payload = {
+    const payload = {
         email, newpwd, newpwdconfirm
     }
 
     try {
-        response = await fetch(`/users/${email}/password`, {
-            method: 'POST', 
+        const response = await fetch(`/users/password`, {
+            method: 'PUT', 
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify(payload)
         })
-        data = await response.json()
+        const data = await response.json()
 
         if (!response.ok) {
-            throw new Error(data.detail || "Registration failed");
+            throw new Error(data.detail || "Password change failed");
         }
-        document.getElementById('change_login').textContent = ("Password change Succeessful");
+        document.getElementById('change_login').textContent = ("Password change Successful");
     } catch (error){
-        document.getElementById('change_login').textContent = ("Password change failed")
+        console.error("Password change error:", error);
+        document.getElementById('change_login').textContent = error.message;
     }
 })
