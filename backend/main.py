@@ -68,7 +68,7 @@ def login(credentials: LoginCreate, db: Session = Depends(get_db)):
 
     return user
 
-@app.put("/users/{user_email}/password", status_code=status.HTTP_200_OK, response_model=RegisterOut)
+@app.put("/users/password", status_code=status.HTTP_200_OK, response_model=RegisterOut)
 def update_password(newinfo: PasswordChange, db: Session = Depends(get_db)):
     user = db.query(User).filter(User.email == newinfo.email).first()
     if user is None:
