@@ -43,4 +43,5 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser.
 - `PUT /users/password` — change a password
 
 ## Website screenshot Link
-`https://github.com/PraiseDosumu/UserAuth/issues/1#issue-6840771335`
+
+Open [https://github.com/PraiseDosumu/UserAuth/issues/1#issue-6840771335](https://github.com/PraiseDosumu/UserAuth/issues/1#issue-6840771335) in your browser.
